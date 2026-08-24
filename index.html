@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <ul class="nav nav-tabs" id="myTab" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link active"
+            id="home-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#home"
+            type="button"
+            role="tab"
+            aria-controls="home"
+            aria-selected="true"
+          >
+            Login
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="profile-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#profile"
+            type="button"
+            role="tab"
+            aria-controls="profile"
+            aria-selected="false"
+          >
+            Signup
+          </button>
+        </li>
+      </ul>
+
+      <div class="tab-content mt-3" id="myTabContent">
+        <div
+          class="tab-pane fade show active"
+          id="home"
+          role="tabpanel"
+          aria-labelledby="home-tab"
+        >
+          <section class="vh-100 login" id="login" style="background-color: gray;">
+            <div class="container-fluid h-custom">
+              <div
+                class="row d-flex justify-content-center align-items-center h-100"
+              >
+                <div class="col-md-9 col-lg-6 col-xl-5">
+                  <h1 class="fw-bold text-center mt-5">Welcome to Gamer Hub</h1>
+                  <img
+                    src="https://static.vecteezy.com/system/resources/previews/059/980/982/non_2x/beautiful-ethereal-nordic-gaming-console-with-controller-no-background-with-transparent-background-precision-free-png.png"
+                    class="img-fluid d-none d-lg-block console"
+                    alt="Sample image"
+                  />
+                </div>
+                <div class="col-md-8 col-lg-6 col-xl-4 offset-xl-1">
+                  <form>
+                    <div
+                      class="d-flex flex-row align-items-center justify-content-center justify-content-lg-start"
+                    >
+                      <p class="lead fw-normal mb-0 me-3">Sign in with</p>
+                      <button
+                        type="button"
+                        data-mdb-button-init
+                        data-mdb-ripple-init
+                        class="btn btn-primary btn-floating mx-1"
+                      >
+                        <i class="fab fa-facebook-f"></i>
+                      </button>
+
+                      <button
+                        type="button"
+                        data-mdb-button-init
+                        data-mdb-ripple-init
+                        class="btn btn-primary btn-floating mx-1"
+                      >
+                        <i class="fab fa-twitter"></i>
+                      </button>
+
+                      <button
+                        type="button"
+                        data-mdb-button-init
+                        data-mdb-ripple-init
+                        class="btn btn-primary btn-floating mx-1"
+                      >
+                        <i class="fab fa-linkedin-in"></i>
+                      </button>
+                    </div>
+
+                    <div class="divider d-flex align-items-center my-4">
+                      <p class="text-center fw-bold mx-3 mb-0">Or</p>
+                    </div>
+
+                    <!-- Email input -->
+                    <div data-mdb-input-init class="form-outline mb-4">
+                      <input
+                        type="email"
+                        id="form3Example3"
+                        class="form-control form-control-lg"
+                        placeholder="Enter a valid email address"
+                      />
+                      <label class="form-label" for="form3Example3"
+                        >Email address</label
+                      >
+                    </div>
+
+                    <!-- Password input -->
+                    <div data-mdb-input-init class="form-outline mb-3">
+                      <input
+                        type="password"
+                        id="form3Example4"
+                        class="form-control form-control-lg"
+                        placeholder="Enter password"
+                      />
+                      <label class="form-label" for="form3Example4"
+                        >Password</label
+                      >
+                    </div>
+
+                    <div
+                      class="d-flex justify-content-between align-items-center"
+                    >
+                      <!-- Checkbox -->
+                      <div class="form-check mb-0">
+                        <input
+                          class="form-check-input me-2"
+                          type="checkbox"
+                          value=""
+                          id="form2Example3"
+                        />
+                        <label class="form-check-label" for="form2Example3">
+                          Remember me
+                        </label>
+                      </div>
+                      <a href="#!" class="text-body">Forgot password?</a>
+                    </div>
+
+                    <a href="hero.html" class="btn btn-primary text-center d-flex justify-content-center mt-4">Login</a>
+                      <p class="small fw-bold mt-2 pt-1 mb-0 text-center">
+                        Don't have an account?
+                        <a href="" class="link-danger">Register</a>
+                      </p>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+        <div
+          class="tab-pane fade"
+          id="profile"
+          role="tabpanel"
+          aria-labelledby="profile-tab"
+        >
+          <section class="h-100" id="signup">
+            <div class="container py-5 h-100">
+              <div
+                class="row d-flex justify-content-center align-items-center h-100"
+              >
+                <div class="col">
+                  <div class="card card-registration my-4">
+                    <div class="row g-0">
+                      <div class="col-xl-6 d-none d-xl-block">
+                        <img
+                          src="https://cdnb.artstation.com/p/assets/images/images/038/425/973/large/nibelart-jett-valorant-low.jpg"
+                          alt="Sample photo"
+                          class="img-fluid h-100"
+                          style="
+                            border-top-left-radius: 0.25rem;
+                            border-bottom-left-radius: 0.25rem;
+                          "
+                        />
+                      </div>
+                      <div class="col-xl-6">
+                        <div class="card-body p-md-5 text-black">
+                          <h3 class="mb-5 text-uppercase" style="color: white;">registration form</h3>
+
+                          <div class="row">
+                            <div class="col-md-6 mb-4">
+                              <div data-mdb-input-init class="form-outline">
+                                <input
+                                  type="text"
+                                  id="form3Example1m"
+                                  class="form-control form-control-lg"
+                                />
+                                <label class="form-label" for="form3Example1m"
+                                  >First name</label
+                                >
+                              </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                              <div data-mdb-input-init class="form-outline">
+                                <input
+                                  type="text"
+                                  id="form3Example1n"
+                                  class="form-control form-control-lg"
+                                />
+                                <label class="form-label" for="form3Example1n"
+                                  >Last name</label
+                                >
+                              </div>
+                            </div>
+                          </div>
+
+                          <div class="row">
+                            <div class="col-md-6 mb-4">
+                              <div data-mdb-input-init class="form-outline">
+                                <input
+                                  type="text"
+                                  id="form3Example1m1"
+                                  class="form-control form-control-lg"
+                                />
+                                <label class="form-label" for="form3Example1m1"
+                                  >Mother's name</label
+                                >
+                              </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                              <div data-mdb-input-init class="form-outline">
+                                <input
+                                  type="text"
+                                  id="form3Example1n1"
+                                  class="form-control form-control-lg"
+                                />
+                                <label class="form-label" for="form3Example1n1"
+                                  >Father's name</label
+                                >
+                              </div>
+                            </div>
+                          </div>
+
+                          <div data-mdb-input-init class="form-outline mb-4">
+                            <input
+                              type="text"
+                              id="form3Example8"
+                              class="form-control form-control-lg"
+                            />
+                            <label class="form-label" for="form3Example8"
+                              >Address</label
+                            >
+                          </div>
+
+                          <div
+                            class="d-md-flex justify-content-start align-items-center mb-4 py-2"
+                          >
+                            <h6 class="mb-0 me-4" style="color: white;">Gender:</h6>
+
+                            <div class="form-check form-check-inline mb-0 me-4">
+                              <input
+                                class="form-check-input"
+                                type="radio"
+                                name="inlineRadioOptions"
+                                id="femaleGender"
+                                value="option1"
+                              />
+                              <label class="form-check-label" for="femaleGender"
+                                >Female</label
+                              >
+                            </div>
+
+                            <div class="form-check form-check-inline mb-0 me-4">
+                              <input
+                                class="form-check-input"
+                                type="radio"
+                                name="inlineRadioOptions"
+                                id="maleGender"
+                                value="option2"
+                              />
+                              <label class="form-check-label" for="maleGender"
+                                >Male</label
+                              >
+                            </div>
+
+                            <div class="form-check form-check-inline mb-0">
+                              <input
+                                class="form-check-input"
+                                type="radio"
+                                name="inlineRadioOptions"
+                                id="otherGender"
+                                value="option3"
+                              />
+                              <label class="form-check-label" for="otherGender"
+                                >Other</label
+                              >
+                            </div>
+                          </div>
+
+                          <div data-mdb-input-init class="form-outline mb-4">
+                            <input
+                              type="date"
+                              id="form3Example9"
+                              class="form-control form-control-lg"
+                            />
+                            <label class="form-label" for="form3Example9"
+                              >Date of Birth</label
+                            >
+                          </div>
+
+                          <div data-mdb-input-init class="form-outline mb-4">
+                            <input
+                              type="text"
+                              id="form3Example90"
+                              class="form-control form-control-lg"
+                            />
+                            <label class="form-label" for="form3Example90"
+                              >Password</label
+                            >
+                          </div>
+
+                          <div data-mdb-input-init class="form-outline mb-4">
+                            <input
+                              type="text"
+                              id="form3Example99"
+                              class="form-control form-control-lg"
+                            />
+                            <label class="form-label" for="form3Example99"
+                              >Confirm Password</label
+                            >
+                          </div>
+
+                          <div data-mdb-input-init class="form-outline mb-4">
+                            <input
+                              type="email"
+                              id="form3Example97"
+                              class="form-control form-control-lg"
+                            />
+                            <label class="form-label" for="form3Example97"
+                              >Email</label
+                            >
+                          </div>
+
+                          <div class="d-flex justify-content-end pt-3">
+                            
+                            <button
+                              type="button"
+                              data-mdb-button-init
+                              data-mdb-ripple-init
+                              class="btn btn-light btn-lg"
+                            >
+                              Login Page
+                            </button>
+                            <button
+                              type="button"
+                              data-mdb-button-init
+                              data-mdb-ripple-init
+                              class="btn btn-warning btn-lg ms-2"
+                            >
+                              Register
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
